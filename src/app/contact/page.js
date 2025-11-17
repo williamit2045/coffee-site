@@ -1,50 +1,37 @@
-"use client";
-
 export default function ContactPage() {
   return (
-    <div className="space-y-12 text-white">
-      <h1 className="text-3xl font-semibold">
-        Liên Hệ
-      </h1>
-      <p className="text-neutral-300 italic">
-        Contact
+    <main className="min-h-screen text-white px-6 py-16">
+      <h1 className="text-3xl font-bold mb-4">Liên Hệ</h1>
+      <p className="text-neutral-300 mb-6 italic">Contact</p>
+
+      <p className="mb-6">
+        Gửi tin nhắn cho chúng tôi và chúng tôi sẽ phản hồi sớm nhất.
+        <br />
+        <span className="text-neutral-400 italic">
+          Send us a message and we will reply as soon as possible.
+        </span>
       </p>
 
-      <p className="text-neutral-400">
-        Gửi tin nhắn cho quán.  
-      </p>
-      <p className="text-sm text-neutral-500 italic">
-        Send us a message.
-      </p>
-
-      <form
-        action="https://formspree.io/f/mwkagyzl"
-        method="POST"
-        className="space-y-4 max-w-md"
-      >
+      <form className="flex flex-col gap-4 max-w-md">
         <input
           name="name"
           placeholder="Tên / Name"
-          className="w-full border border-neutral-700 bg-black p-3 rounded text-neutral-200"
-          required
+          className="px-4 py-3 rounded bg-neutral-900 border border-neutral-700"
         />
-        <input
-          name="email"
-          placeholder="Email"
-          className="w-full border border-neutral-700 bg-black p-3 rounded text-neutral-200"
-          required
-        />
+
         <textarea
           name="message"
           placeholder="Nội dung / Message"
-          className="w-full border border-neutral-700 bg-black p-3 rounded text-neutral-200 h-32"
-          required
-        ></textarea>
+          className="px-4 py-3 rounded bg-neutral-900 border border-neutral-700 h-32"
+        />
 
-        <button className="px-6 py-3 bg-white text-black rounded font-medium">
-          Gửi / Send
+        <button
+          className="px-6 py-3 bg-white text-black rounded font-medium"
+          type="submit"
+        >
+          Gửi <span className="text-neutral-600 text-sm">(Send)</span>
         </button>
       </form>
-    </div>
+    </main>
   );
 }
